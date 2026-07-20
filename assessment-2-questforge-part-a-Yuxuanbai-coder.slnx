@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="QuestForge.Test/QuestForge.Test.csproj" />
+  <Project Path="QuestForge/QuestForge.csproj" />
+</Solution>
